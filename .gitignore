@@ -1,0 +1,24 @@
+# 环境变量（含 API 密钥，勿提交）
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# 敏感图片
+payment.jpg
+
+# 队友作品
+张煜杰作品/
+
+# zip压缩包
+lqc交互展示demo.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db

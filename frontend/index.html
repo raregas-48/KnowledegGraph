@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>信号与系统 — 知识图谱</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Cytoscape.js CDN -->
+    <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+    <!-- marked.js Markdown 渲染 -->
+    <script src="https://unpkg.com/marked@15.0.0/marked.min.js"></script>
+    <!-- KaTeX 数学公式渲染 -->
+    <link rel="stylesheet" href="https://unpkg.com/katex@0.16.11/dist/katex.min.css">
+    <script src="https://unpkg.com/katex@0.16.11/dist/katex.min.js"></script>
+    <script src="https://unpkg.com/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+    <!-- 顶部搜索栏 -->
+    <header id="toolbar">
+        <div class="toolbar-left">
+            <h1 class="app-title">信号与系统 · 知识图谱</h1>
+        </div>
+        <div class="toolbar-center">
+            <div class="search-wrapper">
+                <input type="text" id="search-input" placeholder="搜索知识点...">
+                <div id="search-results" class="search-dropdown hidden"></div>
+            </div>
+        </div>
+        <div class="toolbar-right">
+            <button id="btn-doc-analyze" title="解析文档">📋 解析文档</button>
+            <input type="file" id="doc-file-input" accept=".pptx,.ppt,.pdf,.docx,.doc,.txt" style="display:none">
+            <button id="btn-random-review" title="随机复习">🎴 随机复习</button>
+            <button id="btn-learning-path" title="学习路径">学习路径</button>
+            <button id="btn-toggle-cross" title="切换跨章节关联">🔗 跨关联</button>
+            <button id="btn-fit" title="适配屏幕">⊞ 适配</button>
+            <button id="btn-reset" title="重置布局">↺ 重置</button>
+            <button id="btn-export" title="导出PNG">📷 导出</button>
+            <button id="btn-donate" title="支持作者">❤️ 支持作者</button>
+        </div>
+    </header>
+
+    <!-- 主体区域 -->
+    <div id="main-container">
+        <!-- 图谱画布 -->
+        <div id="cy-container">
+            <div id="cy"></div>
+            <!-- 学习路径信息卡片 -->
+            <div id="path-badge" class="hidden">
+                <div class="path-badge-header">
+                    <span id="path-badge-title"></span>
+                    <span id="path-badge-count"></span>
+                </div>
+                <div id="path-badge-steps"></div>
+                <button class="path-clear-btn" onclick="clearLearningPath()">清除高亮</button>
+            </div>
+
+            <!-- 图例 -->
+            <div id="legend">
+                <div class="legend-item"><span class="legend-line hierarchy"></span> 层级关系</div>
+                <div class="legend-item"><span class="legend-line prerequisite"></span> 前置知识</div>
+                <div class="legend-item"><span class="legend-line related"></span> 相关知识点</div>
+                <div class="legend-item"><span class="legend-line compare"></span> 对比</div>
+                <div class="legend-item"><span class="legend-line extends"></span> 扩展</div>
+            </div>
+        </div>
+
+        <!-- 右侧详情面板 -->
+        <aside id="detail-panel" class="hidden">
+            <div id="detail-header">
+                <h2 id="detail-label"></h2>
+                <button id="detail-close">✕</button>
+            </div>
+            <div id="detail-breadcrumb"></div>
+            <div id="detail-content">
+                <section id="detail-basic">
+                    <h3>基本信息</h3>
+                    <div class="info-row"><span class="info-key">ID:</span><span id="detail-id"></span></div>
+                    <div class="info-row"><span class="info-key">深度:</span><span id="detail-depth"></span></div>
+                    <div class="info-row"><span class="info-key">父节点数:</span><span id="detail-parent-count"></span></div>
+                    <button id="btn-detail-flashcard" style="width:100%;margin-top:8px;padding:6px 0;border:1px solid var(--color-border);border-radius:6px;background:#fff;font-size:13px;cursor:pointer;">🎴 查看闪卡</button>
+                </section>
+                <section id="detail-parents-section">
+                    <h3>父节点</h3>
+                    <ul id="detail-parents"></ul>
+                </section>
+                <section id="detail-children-section">
+                    <h3>子节点</h3>
+                    <ul id="detail-children"></ul>
+                </section>
+                <section id="detail-application-section">
+                    <h3>💡 后续应用</h3>
+                    <p id="detail-application" style="font-size:13px;line-height:1.65;color:var(--color-text);"></p>
+                </section>
+                <section id="detail-example-section" class="hidden">
+                    <h3>📝 例题</h3>
+                    <div id="detail-example-content">
+                        <p id="detail-example-problem" style="font-size:13px;line-height:1.7;"></p>
+                        <button id="btn-show-answer" style="padding:5px 14px;border:1px solid var(--color-primary);border-radius:6px;background:#fff;color:var(--color-primary);font-size:13px;cursor:pointer;margin-top:6px;">显示答案</button>
+                        <div id="detail-example-answer" class="hidden" style="margin-top:8px;padding:10px 12px;background:#f0faf5;border-left:3px solid #27ae60;border-radius:4px;font-size:13px;line-height:1.7;"></div>
+                    </div>
+                </section>
+                <section id="detail-cross-section">
+                    <h3>跨章节关联</h3>
+                    <ul id="detail-cross-relations"></ul>
+                    <button id="btn-add-relation" class="btn-add">+ 添加关联</button>
+                    <div id="add-relation-form" class="hidden">
+                        <select id="form-target" aria-label="选择目标知识点"></select>
+                        <select id="form-type" aria-label="选择关联类型">
+                            <option value="prerequisite">前置知识</option>
+                            <option value="related">相关</option>
+                            <option value="compare">对比</option>
+                            <option value="extends">扩展</option>
+                        </select>
+                        <input type="text" id="form-label" placeholder="关联描述（可选）">
+                        <button id="btn-save-relation">保存</button>
+                        <button id="btn-cancel-relation">取消</button>
+                    </div>
+                </section>
+            </div>
+        </aside>
+    </div>
+
+    <!-- 加载提示 -->
+    <div id="loading" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>加载知识图谱中...</p>
+    </div>
+
+    <!-- 层级筛选按钮（左上角） -->
+    <button id="btn-filter" title="层级筛选">筛选</button>
+    <div id="filter-dropdown" class="filter-dropdown hidden">
+        <label class="filter-item"><input type="checkbox" value="0" checked> <span class="filter-dot" style="background:#c0392b"></span> 章节层</label>
+        <label class="filter-item"><input type="checkbox" value="1" checked> <span class="filter-dot" style="background:#7fb3d8"></span> 节层</label>
+        <label class="filter-item"><input type="checkbox" value="2" checked> <span class="filter-dot" style="background:#82e0aa"></span> 知识点层</label>
+        <label class="filter-item"><input type="checkbox" value="3" checked> <span class="filter-dot" style="background:#f9e79f"></span> 细节层</label>
+    </div>
+
+    <!-- AI 助教浮动按钮 -->
+    <button id="chat-toggle" title="AI助教">🤖</button>
+
+    <!-- AI 助教聊天面板 -->
+    <div id="chat-panel" class="hidden">
+        <div id="chat-header">
+            <span>🤖 AI 助教</span>
+            <div class="chat-header-btns">
+                <button id="chat-maximize" title="放大/还原">🗖</button>
+                <button id="chat-close" title="关闭">✕</button>
+            </div>
+        </div>
+        <div id="chat-messages"></div>
+        <div id="chat-input-area">
+            <input type="text" id="chat-input" placeholder="输入问题，按 Enter 发送...">
+            <button id="chat-send">发送</button>
+        </div>
+    </div>
+
+    <!-- 学习路径弹窗 -->
+    <div id="path-modal" class="path-modal hidden">
+        <div class="path-modal-content">
+            <div class="path-modal-header">
+                <h3>🗺 学习路径</h3>
+                <button id="path-modal-close">✕</button>
+            </div>
+            <div class="path-modal-body">
+                <input type="text" id="path-search-input" placeholder="输入想学的知识点，按 Enter 搜索...">
+                <div id="path-results"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 文档解析结果面板 -->
+    <div id="doc-result-panel" class="doc-result-panel hidden">
+        <div id="doc-result-header">
+            <span>📋 文档解析结果</span>
+            <button id="doc-result-close">✕</button>
+        </div>
+        <div id="doc-result-body"></div>
+    </div>
+
+    <!-- 打赏弹窗 -->
+    <div id="donate-modal" class="donate-modal hidden">
+        <div class="donate-content">
+            <div class="donate-header">
+                <span>❤️ 支持作者</span>
+                <button id="donate-close">✕</button>
+            </div>
+            <div style="padding:24px 20px;text-align:center;">
+                <p style="font-size:14px;color:var(--color-text);margin-bottom:16px;">关注气体喵，关注气体谢谢喵 🌹</p>
+                <div style="width:220px;height:220px;border-radius:8px;border:1px dashed var(--color-border);display:flex;align-items:center;justify-content:center;margin:0 auto;color:var(--color-text-light);font-size:13px;">赞赏码未上传<br>请本地放置 payment.jpg</div>
+                <p style="font-size:12px;color:var(--color-text-light);margin-top:12px;">请使用微信/支付宝扫码赞赏</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 闪卡翻转遮罩 -->
+    <div id="flashcard-overlay" class="flashcard-overlay hidden">
+        <div id="flashcard-card" class="flashcard-card">
+            <div class="flashcard-face flashcard-front">
+                <span class="flashcard-label">📖 知识点</span>
+                <h2 id="flashcard-front-text"></h2>
+                <span class="flashcard-hint">点击翻转</span>
+            </div>
+            <div class="flashcard-face flashcard-back">
+                <span class="flashcard-label">📝 定义 / 公式 / 要点</span>
+                <div id="flashcard-back-text" class="flashcard-back-content"></div>
+                <div class="flashcard-back-actions">
+                    <button id="flashcard-edit-btn">✏️ 编辑</button>
+                </div>
+            </div>
+        </div>
+        <button id="flashcard-close" class="flashcard-close-btn">✕</button>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/graph-renderer.js"></script>
+    <script src="js/interactions.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/detail-panel.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/learning-path.js"></script>
+    <script src="js/flashcard.js"></script>
+    <script src="js/doc-analyzer.js"></script>
+    <script src="js/donate.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

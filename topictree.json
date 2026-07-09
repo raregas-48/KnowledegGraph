@@ -1,0 +1,926 @@
+[
+    {
+        "id": 1204,
+        "children": [
+            {
+                "id": 1219,
+                "children": [],
+                "show": false,
+                "label": "信号与系统的概念"
+            },
+            {
+                "id": 1220,
+                "children": [],
+                "show": false,
+                "label": "信号的描述及其分类"
+            },
+            {
+                "id": 1224,
+                "children": [],
+                "show": false,
+                "label": "常用信号"
+            },
+            {
+                "id": 1225,
+                "children": [],
+                "show": false,
+                "label": "信号的基本运算"
+            }
+        ],
+        "show": false,
+        "label": "绪论"
+    },
+    {
+        "id": 1206,
+        "children": [
+            {
+                "id": 1218,
+                "children": [],
+                "show": false,
+                "label": "信号分解的基本概念"
+            },
+            {
+                "id": 1226,
+                "children": [
+                    {
+                        "id": 1229,
+                        "children": [],
+                        "show": false,
+                        "label": "正交函数集的定义"
+                    },
+                    {
+                        "id": 1230,
+                        "children": [],
+                        "show": false,
+                        "label": "常见的正交函数集"
+                    }
+                ],
+                "show": false,
+                "label": "正交函数集"
+            },
+            {
+                "id": 1231,
+                "children": [
+                    {
+                        "id": 1232,
+                        "children": [],
+                        "show": false,
+                        "label": "正交函数集的完备性"
+                    },
+                    {
+                        "id": 1233,
+                        "children": [],
+                        "show": false,
+                        "label": "均方误差准则下的近似分解"
+                    }
+                ],
+                "show": false,
+                "label": "信号在正交函数集上的分解"
+            }
+        ],
+        "show": false,
+        "label": "正交函数集与正交分解"
+    },
+    {
+        "id": 1207,
+        "children": [
+            {
+                "id": 1254,
+                "children": [],
+                "show": false,
+                "label": "傅里叶级数的概念"
+            },
+            {
+                "id": 1248,
+                "children": [],
+                "show": false,
+                "label": "周期信号傅里叶级数展开的三种形式"
+            },
+            {
+                "id": 1252,
+                "children": [],
+                "show": false,
+                "label": "信号奇偶性与其傅里叶级数的关系"
+            },
+            {
+                "id": 1253,
+                "children": [],
+                "show": false,
+                "label": "有限项傅里叶级数与均方误差"
+            }
+        ],
+        "show": false,
+        "label": "连续周期信号的傅里叶级数"
+    },
+    {
+        "id": 1208,
+        "children": [
+            {
+                "id": 1257,
+                "children": [
+                    {
+                        "id": 1267,
+                        "children": [],
+                        "show": false,
+                        "label": "从连续周期信号的傅里叶级数到连续非周期信号的傅里叶变换"
+                    },
+                    {
+                        "id": 1273,
+                        "children": [
+                            {
+                                "id": 1274,
+                                "children": [],
+                                "show": false,
+                                "label": "傅里叶变换对"
+                            },
+                            {
+                                "id": 1275,
+                                "children": [],
+                                "show": false,
+                                "label": "傅里叶变换存在的充分条件"
+                            }
+                        ],
+                        "show": false,
+                        "label": "非周期信号的傅里叶变换对"
+                    },
+                    {
+                        "id": 1259,
+                        "children": [],
+                        "show": false,
+                        "label": "典型连续非周期信号的傅里叶变换举例"
+                    }
+                ],
+                "show": false,
+                "label": "连续非周期信号的傅里叶变换"
+            },
+            {
+                "id": 1276,
+                "children": [],
+                "show": false,
+                "label": "傅里叶变换的基本性质"
+            },
+            {
+                "id": 1283,
+                "children": [
+                    {
+                        "id": 1284,
+                        "children": [],
+                        "show": false,
+                        "label": "典型连续周期信号的傅里叶变换举例"
+                    },
+                    {
+                        "id": 1286,
+                        "children": [],
+                        "show": false,
+                        "label": "一般周期信号的傅里叶变换"
+                    },
+                    {
+                        "id": 1287,
+                        "children": [],
+                        "show": false,
+                        "label": "周期信号的傅里叶级数与非周期信号的傅里叶变换的关系"
+                    }
+                ],
+                "show": false,
+                "label": "连续周期信号的傅里叶变换"
+            }
+        ],
+        "show": false,
+        "label": "连续信号的傅里叶变换"
+    },
+    {
+        "id": 1209,
+        "children": [
+            {
+                "id": 1288,
+                "children": [],
+                "show": false,
+                "label": "拉氏变换的定义"
+            },
+            {
+                "id": 1291,
+                "children": [],
+                "show": false,
+                "label": "拉氏变换的物理意义"
+            },
+            {
+                "id": 1295,
+                "children": [
+                    {
+                        "id": 1296,
+                        "children": [],
+                        "show": false,
+                        "label": "收敛坐标、收敛轴、收敛域的定义"
+                    },
+                    {
+                        "id": 1297,
+                        "children": [],
+                        "show": false,
+                        "label": "常见函数的收敛坐标"
+                    },
+                    {
+                        "id": 1301,
+                        "children": [],
+                        "show": false,
+                        "label": "0-与0+问题"
+                    }
+                ],
+                "show": false,
+                "label": "拉氏变换的收敛"
+            },
+            {
+                "id": 1302,
+                "children": [],
+                "show": false,
+                "label": "常用函数的拉氏变换"
+            },
+            {
+                "id": 1306,
+                "children": [
+                    {
+                        "id": 1617,
+                        "children": [],
+                        "label": "线性/尺度变换",
+                        "show": false
+                    },
+                    {
+                        "id": 1618,
+                        "children": [],
+                        "label": "时移/s域平移",
+                        "show": false
+                    },
+                    {
+                        "id": 1619,
+                        "children": [],
+                        "label": "微分/积分",
+                        "show": false
+                    },
+                    {
+                        "id": 1620,
+                        "children": [],
+                        "label": "初值定理与终值定理",
+                        "show": false
+                    }
+                ],
+                "show": false,
+                "label": "拉氏变换的基本性质"
+            },
+            {
+                "id": 1316,
+                "children": [],
+                "show": false,
+                "label": "双边拉氏变换"
+            }
+        ],
+        "show": false,
+        "label": "拉氏变换"
+    },
+    {
+        "id": 1210,
+        "children": [
+            {
+                "id": 1320,
+                "children": [],
+                "show": false,
+                "label": "系统的概念与表示"
+            },
+            {
+                "id": 1330,
+                "children": [
+                    {
+                        "id": 1331,
+                        "children": [],
+                        "show": false,
+                        "label": "连续（时间）系统和离散（时间）系统"
+                    },
+                    {
+                        "id": 1335,
+                        "children": [],
+                        "label": "因果系统和非因果系统",
+                        "show": false
+                    },
+                    {
+                        "id": 1336,
+                        "children": [],
+                        "label": "稳定系统和非稳定系统",
+                        "show": false
+                    },
+                    {
+                        "id": 1337,
+                        "children": [],
+                        "label": "线性系统和非线性系统",
+                        "show": false
+                    },
+                    {
+                        "id": 1338,
+                        "children": [],
+                        "label": "时不变系统和时变系统",
+                        "show": false
+                    }
+                ],
+                "show": false,
+                "label": "系统的分类"
+            },
+            {
+                "id": 1339,
+                "children": [
+                    {
+                        "id": 1340,
+                        "children": [],
+                        "show": false,
+                        "label": "LTI系统的定义"
+                    },
+                    {
+                        "id": 1341,
+                        "children": [],
+                        "show": false,
+                        "label": "LTI系统的微分特性与积分特性"
+                    }
+                ],
+                "show": false,
+                "label": "线性时不变系统（LTI系统）"
+            },
+            {
+                "id": 1344,
+                "children": [{
+                    "id": 1355,
+                    "children": [
+                        {
+                            "id": 1345,
+                            "children": [],
+                            "show": false,
+                            "label": "齐次解"
+                        },
+                        {
+                            "id": 1352,
+                            "children": [],
+                            "show": false,
+                            "label": "特解"
+                        },
+                        {
+                            "id": 1364,
+                            "children": [],
+                            "show": false,
+                            "label": "冲激函数匹配法：求从0-到0+状态的转换"
+                        }
+                    ],
+                    "show": false,
+                    "label": "完全解：齐次解+特解"
+                }],
+                "show": false,
+                "label": "时域经典分析法"
+            },
+            {
+                "id": 1515,
+                "children": [
+                    {
+                        "id": 1516,
+                        "children": [
+                            {
+                                "id": 1517,
+                                "children": [],
+                                "label": "零输入响应、零状态响应的概念",
+                                "show": false
+                            },
+                            {
+                                "id": 1518,
+                                "children": [],
+                                "label": "零输入响应、零状态响应的求解方法",
+                                "show": false
+                            }
+                        ],
+                        "label": "零输入响应与零状态响应",
+                        "show": false
+                    },
+                    {
+                        "id": 1519,
+                        "children": [
+                            {
+                                "id": 1520,
+                                "children": [],
+                                "label": "冲激响应与阶跃响应",
+                                "show": false
+                            },
+                            {
+                                "id": 1521,
+                                "children": [],
+                                "label": "卷积的引入",
+                                "show": false
+                            }
+                        ],
+                        "label": "卷积法求解系统零状态响应",
+                        "show": false
+                    },
+                    {
+                        "id": 1524,
+                        "children": [
+                            {
+                                "id": 1525,
+                                "children": [],
+                                "label": "卷积的时域性质",
+                                "show": false
+                            },
+                            {
+                                "id": 1526,
+                                "children": [],
+                                "label": "卷积的频域性质"
+                            }
+                        ],
+                        "label": "卷积的性质",
+                        "show": false
+                    }
+                ],
+                "label": "卷积法",
+                "show": false
+            }
+        ],
+        "show": false,
+        "label": "连续时间系统的时域分析"
+    },
+    {
+        "id": 1211,
+        "children": [
+            {
+                "id": 1527,
+                "children": [
+                    {
+                        "id": 1528,
+                        "children": [],
+                        "label": "系统函数的定义",
+                        "show": false
+                    },
+                    {
+                        "id": 1529,
+                        "children": [],
+                        "label": "系统函数的求法",
+                        "show": false
+                    },
+                    {
+                        "id": 1530,
+                        "children": [],
+                        "label": "系统函数的应用：求解零状态响应",
+                        "show": false
+                    }
+                ],
+                "label": "系统函数 H(s)",
+                "show": false
+            },
+            {
+                "id": 1531,
+                "children": [
+                    {
+                        "id": 1534,
+                        "children": [],
+                        "label": "部分分式分解法",
+                        "show": false
+                    },
+                    {
+                        "id": 1535,
+                        "children": [],
+                        "label": "根据极点的三种情况，进行拉氏逆变换",
+                        "show": false
+                    }
+                ],
+                "label": "拉氏逆变换",
+                "show": false
+            },
+            {
+                "id": 1532,
+                "children": [
+                    {
+                        "id": 1536,
+                        "children": [],
+                        "label": "系统函数H(s)的零、极点",
+                        "show": false
+                    },
+                    {
+                        "id": 1537,
+                        "children": [],
+                        "label": "系统函数H(s)的零、极点图",
+                        "show": false
+                    },
+                    {
+                        "id": 1538,
+                        "children": [],
+                        "label": "H(s)零、极点与 h(t) 波形特征",
+                        "show": false
+                    },
+                    {
+                        "id": 1539,
+                        "children": [],
+                        "label": "H(s) 、E(s)的极点分布与自由响应、受迫响应特性的对应",
+                        "show": false
+                    }
+                ],
+                "label": "由系统函数零、极点分布分析时域特性",
+                "show": false
+            },
+            {
+                "id": 1533,
+                "children": [
+                    {
+                        "id": 1540,
+                        "children": [],
+                        "label": "系统的稳定性定义",
+                        "show": false
+                    },
+                    {
+                        "id": 1541,
+                        "children": [],
+                        "label": "系统稳定性分类及判断",
+                        "show": false
+                    }
+                ],
+                "label": "线性系统的稳定性分析",
+                "show": false
+            }
+        ],
+        "show": false,
+        "label": "连续时间系统的S域分析"
+    },
+    {
+        "id": 1212,
+        "children": [
+            {
+                "id": 1542,
+                "children": [],
+                "label": "离散时间信号（序列）及其表示",
+                "show": false
+            },
+            {
+                "id": 1545,
+                "children": [],
+                "label": "典型离散时间信号",
+                "show": false
+            },
+            {
+                "id": 1554,
+                "children": [],
+                "label": "离散时间信号的基本运算",
+                "show": false
+            },
+            {
+                "id": 1558,
+                "children": [],
+                "label": "离散时间系统的基本概念",
+                "show": false
+            },
+            {
+                "id": 1561,
+                "children": [
+                    {
+                        "id": 1562,
+                        "children": [],
+                        "label": "因果系统",
+                        "show": false
+                    },
+                    {
+                        "id": 1563,
+                        "children": [],
+                        "label": "稳定系统",
+                        "show": false
+                    },
+                    {
+                        "id": 1564,
+                        "children": [],
+                        "label": "线性系统"
+                    },
+                    {
+                        "id": 1565,
+                        "children": [],
+                        "label": "时不变系统"
+                    }
+                ],
+                "label": "离散时间系统的分类",
+                "show": false
+            },
+            {
+                "id": 1566,
+                "children": [
+                    {
+                        "id": 1567,
+                        "children": [
+                            {
+                                "id": 1568,
+                                "children": [],
+                                "label": "迭代法",
+                                "show": false
+                            },
+                            {
+                                "id": 1569,
+                                "children": [],
+                                "label": "时域经典法",
+                                "show": false
+                            },
+                            {
+                                "id": 1515,
+                                "children": [],
+                                "label": "卷积法",
+                                "show": false
+                            }
+                        ],
+                        "label": "时域法",
+                        "show": false
+                    },
+                    {
+                        "id": 1570,
+                        "children": [
+                            {
+                                "id": 1571,
+                                "children": [],
+                                "label": "离散时间傅里叶变换/离散傅里叶变换/快速傅里叶变换",
+                                "show": false
+                            },
+                            {
+                                "id": 1572,
+                                "children": [],
+                                "label": "z变换",
+                                "show": false
+                            }
+                        ],
+                        "label": "变换域法",
+                        "show": false
+                    }
+                ],
+                "label": "离散时间系统的分析方法",
+                "show": false
+            }
+        ],
+        "show": false,
+        "label": "离散信号与离散系统"
+    },
+    {
+        "id": 1213,
+        "children": [
+            {
+                "id": 1516,
+                "children": [],
+                "label": "零输入响应与零状态响应",
+                "show": false
+            },
+            {
+                "id": 1519,
+                "children": [
+                    {
+                        "id": 1573,
+                        "children": [],
+                        "label": "单位样值响应",
+                        "show": false
+                    },
+                    {
+                        "id": 1574,
+                        "children": [],
+                        "label": "卷积的引入：从单位样值响应到系统（零状态）响应",
+                        "show": false
+                    }
+                ],
+                "label": "卷积法求解系统零状态响应",
+                "show": false
+            },
+            {
+                "id": 1575,
+                "children": [
+                    {
+                        "id": 1524,
+                        "children": [],
+                        "label": "卷积的性质",
+                        "show": false
+                    },
+                    {
+                        "id": 1576,
+                        "children": [],
+                        "label": "离散互联系统的单位样值响应",
+                        "show": false
+                    }
+                ],
+                "label": "卷积的性质与互联系统的单位样值响应",
+                "show": false
+            },
+            {
+                "id": 1577,
+                "children": [
+                    {
+                        "id": 1578,
+                        "children": [],
+                        "label": "定义法或解析式法",
+                        "show": false
+                    },
+                    {
+                        "id": 1579,
+                        "children": [],
+                        "label": "图解法",
+                        "show": false
+                    },
+                    {
+                        "id": 1580,
+                        "children": [],
+                        "label": "对位相乘求和法",
+                        "show": false
+                    },
+                    {
+                        "id": 1581,
+                        "children": [],
+                        "label": "利用性质",
+                        "show": false
+                    }
+                ],
+                "label": "卷积的计算",
+                "show": false
+            },
+            {
+                "id": 1582,
+                "children": [],
+                "label": "离散时间系统与连续时间系统时域分析方法比较",
+                "show": false
+            }
+        ],
+        "show": false,
+        "label": "离散时间系统及卷积"
+    },
+    {
+        "id": 1214,
+        "children": [
+            {
+                "id": 1572,
+                "children": [
+                    {
+                        "id": 1583,
+                        "children": [
+                            {
+                                "id": 1584,
+                                "children": [],
+                                "label": "z变换的定义"
+                            },
+                            {
+                                "id": 1585,
+                                "children": [],
+                                "label": "z变换的收敛域"
+                            }
+                        ],
+                        "label": "z变换及其收敛域",
+                        "show": false
+                    },
+                    {
+                        "id": 1586,
+                        "children": [],
+                        "label": "典型序列的z变换",
+                        "show": false
+                    },
+                    {
+                        "id": 1591,
+                        "children": [
+                            {
+                                "id": 1592,
+                                "children": [],
+                                "label": "幂级数展开法（长除法）",
+                                "show": false
+                            },
+                            {
+                                "id": 1593,
+                                "children": [],
+                                "label": "部分分式法",
+                                "show": false
+                            }
+                        ],
+                        "label": "逆z变换",
+                        "show": false
+                    },
+                    {
+                        "id": 1594,
+                        "children": [
+                            {
+                                "id": 1621,
+                                "children": [],
+                                "label": "线性/位移性",
+                                "show": false
+                            },
+                            {
+                                "id": 1622,
+                                "children": [],
+                                "label": "序列线性加权/指数加权",
+                                "show": false
+                            },
+                            {
+                                "id": 1623,
+                                "children": [],
+                                "label": "初值定理/终值定理",
+                                "show": false
+                            },
+                            {
+                                "id": 1624,
+                                "children": [],
+                                "label": "时域/z域卷积定理",
+                                "show": false
+                            }
+                        ],
+                        "label": "z变换的性质",
+                        "show": false
+                    }
+                ],
+                "label": "z变换",
+                "show": false
+            },
+            {
+                "id": 1600,
+                "children": [
+                    {
+                        "id": 1601,
+                        "children": [],
+                        "label": "应用z变换求解差分方程",
+                        "show": false
+                    },
+                    {
+                        "id": 1602,
+                        "children": [],
+                        "label": "系统函数",
+                        "show": false
+                    },
+                    {
+                        "id": 1603,
+                        "children": [{
+                            "id": 1604,
+                            "children": [],
+                            "label": "s平面与z平面的映射关系",
+                            "show": false
+                        }],
+                        "label": "z变换与拉氏变换的关系",
+                        "show": false
+                    },
+                    {
+                        "id": 1605,
+                        "children": [
+                            {
+                                "id": 1606,
+                                "children": [],
+                                "label": "系统函数零极点分布对系统特性的影响",
+                                "show": false
+                            },
+                            {
+                                "id": 1607,
+                                "children": [],
+                                "label": "因果系统的收敛域 - z域",
+                                "show": false
+                            },
+                            {
+                                "id": 1608,
+                                "children": [],
+                                "label": "离散系统稳定性分析 - z域",
+                                "show": false
+                            }
+                        ],
+                        "label": "系统的z域分析",
+                        "show": false
+                    }
+                ],
+                "label": "z域分析",
+                "show": false
+            }
+        ],
+        "show": false,
+        "label": "z变换与z域分析"
+    },
+    {
+        "id": 1609,
+        "children": [
+            {
+                "id": 1610,
+                "children": [],
+                "label": "离散周期信号的傅里叶级数DFS",
+                "show": false
+            },
+            {
+                "id": 1611,
+                "children": [],
+                "label": "离散时间傅里叶变换DTFT",
+                "show": false
+            },
+            {
+                "id": 1612,
+                "children": [],
+                "label": "四种信号的傅里叶分析",
+                "show": false
+            }
+        ],
+        "label": "离散时间信号的傅里叶分析",
+        "show": false
+    },
+    {
+        "id": 1613,
+        "children": [
+            {
+                "id": 1615,
+                "children": [],
+                "label": "离散傅里叶变换DFT",
+                "show": false
+            },
+            {
+                "id": 1616,
+                "children": [],
+                "label": "快速傅里叶变换FFT",
+                "show": false
+            }
+        ],
+        "label": "离散傅里叶变换与快速傅里叶变换",
+        "show": false
+    }
+]

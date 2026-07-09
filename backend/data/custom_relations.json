@@ -1,0 +1,730 @@
+[
+  {
+    "id": "cr_1",
+    "sourceId": 1535,
+    "targetId": 1586,
+    "label": "计算相似",
+    "type": "related",
+    "createdAt": "2026-06-13T22:15:09.793655"
+  },
+  {
+    "id": "cr_2",
+    "sourceId": 1218,
+    "targetId": 1254,
+    "label": "正交分解是傅里叶级数的理论基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.597683"
+  },
+  {
+    "id": "cr_3",
+    "sourceId": 1229,
+    "targetId": 1254,
+    "label": "正交函数集是理解傅里叶级数展开的前提",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.606665"
+  },
+  {
+    "id": "cr_4",
+    "sourceId": 1233,
+    "targetId": 1253,
+    "label": "均方误差准则用于评估有限项傅里叶级数的近似质量",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.613738"
+  },
+  {
+    "id": "cr_5",
+    "sourceId": 1254,
+    "targetId": 1267,
+    "label": "傅里叶级数是理解傅里叶变换的必经之路",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.621248"
+  },
+  {
+    "id": "cr_6",
+    "sourceId": 1248,
+    "targetId": 1274,
+    "label": "三种傅里叶级数形式是傅里叶变换对的前置",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.628622"
+  },
+  {
+    "id": "cr_7",
+    "sourceId": 1267,
+    "targetId": 1274,
+    "label": "从FS到FT的过渡引出傅里叶变换对",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.635922"
+  },
+  {
+    "id": "cr_8",
+    "sourceId": 1274,
+    "targetId": 1288,
+    "label": "傅里叶变换是拉氏变换在虚轴上的特例",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.644283"
+  },
+  {
+    "id": "cr_9",
+    "sourceId": 1276,
+    "targetId": 1306,
+    "label": "FT性质是拉氏变换性质的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.652693"
+  },
+  {
+    "id": "cr_10",
+    "sourceId": 1219,
+    "targetId": 1320,
+    "label": "先理解信号概念才能理解系统",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.660214"
+  },
+  {
+    "id": "cr_11",
+    "sourceId": 1220,
+    "targetId": 1330,
+    "label": "信号分类知识是系统分类的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.668366"
+  },
+  {
+    "id": "cr_12",
+    "sourceId": 1344,
+    "targetId": 1211,
+    "label": "时域分析是S域分析的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.675490"
+  },
+  {
+    "id": "cr_13",
+    "sourceId": 1515,
+    "targetId": 1527,
+    "label": "卷积法是理解系统函数H(s)的前提",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.682589"
+  },
+  {
+    "id": "cr_14",
+    "sourceId": 1520,
+    "targetId": 1527,
+    "label": "冲激响应h(t)的LT即为系统函数H(s)",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.690301"
+  },
+  {
+    "id": "cr_15",
+    "sourceId": 1340,
+    "targetId": 1528,
+    "label": "LTI系统是系统函数概念的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.697497"
+  },
+  {
+    "id": "cr_16",
+    "sourceId": 1536,
+    "targetId": 1540,
+    "label": "零极点分布是分析稳定性的工具",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.704477"
+  },
+  {
+    "id": "cr_17",
+    "sourceId": 1288,
+    "targetId": 1536,
+    "label": "拉氏变换是零极点分析的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.711106"
+  },
+  {
+    "id": "cr_18",
+    "sourceId": 1320,
+    "targetId": 1558,
+    "label": "连续系统概念是离散系统的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.717616"
+  },
+  {
+    "id": "cr_19",
+    "sourceId": 1344,
+    "targetId": 1566,
+    "label": "连续时域分析方法是离散时域分析的前置",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.723450"
+  },
+  {
+    "id": "cr_20",
+    "sourceId": 1515,
+    "targetId": 1519,
+    "label": "连续卷积是离散卷积的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.730204"
+  },
+  {
+    "id": "cr_21",
+    "sourceId": 1288,
+    "targetId": 1584,
+    "label": "拉氏变换是z变换的连续域对应",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.737157"
+  },
+  {
+    "id": "cr_22",
+    "sourceId": 1211,
+    "targetId": 1600,
+    "label": "S域分析是Z域分析的基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.740158"
+  },
+  {
+    "id": "cr_23",
+    "sourceId": 1274,
+    "targetId": 1611,
+    "label": "连续FT是理解DTFT的前提",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.750313"
+  },
+  {
+    "id": "cr_24",
+    "sourceId": 1611,
+    "targetId": 1615,
+    "label": "DTFT频域采样即得DFT",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.756839"
+  },
+  {
+    "id": "cr_25",
+    "sourceId": 1615,
+    "targetId": 1616,
+    "label": "DFT是FFT算法的数学基础",
+    "type": "prerequisite",
+    "createdAt": "2026-06-13T22:19:10.762996"
+  },
+  {
+    "id": "cr_26",
+    "sourceId": 1220,
+    "targetId": 1542,
+    "label": "连续信号分类 vs 离散信号表示，结构对称",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.769248"
+  },
+  {
+    "id": "cr_27",
+    "sourceId": 1225,
+    "targetId": 1554,
+    "label": "连续信号运算 vs 离散信号运算，一一对应",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.775337"
+  },
+  {
+    "id": "cr_28",
+    "sourceId": 1224,
+    "targetId": 1545,
+    "label": "连续常用信号 vs 离散典型信号",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.781576"
+  },
+  {
+    "id": "cr_29",
+    "sourceId": 1331,
+    "targetId": 1561,
+    "label": "连续系统分类 vs 离散系统分类，一一对称",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.786676"
+  },
+  {
+    "id": "cr_30",
+    "sourceId": 1344,
+    "targetId": 1566,
+    "label": "连续时域分析 vs 离散时域分析，方法对应",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.795247"
+  },
+  {
+    "id": "cr_31",
+    "sourceId": 1337,
+    "targetId": 1564,
+    "label": "连续线性系统 vs 离散线性系统",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.799775"
+  },
+  {
+    "id": "cr_32",
+    "sourceId": 1338,
+    "targetId": 1565,
+    "label": "连续时不变 vs 离散时不变",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.809100"
+  },
+  {
+    "id": "cr_33",
+    "sourceId": 1335,
+    "targetId": 1562,
+    "label": "连续因果 vs 离散因果",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.815604"
+  },
+  {
+    "id": "cr_34",
+    "sourceId": 1336,
+    "targetId": 1563,
+    "label": "连续稳定 vs 离散稳定",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.822612"
+  },
+  {
+    "id": "cr_35",
+    "sourceId": 1520,
+    "targetId": 1573,
+    "label": "冲激响应h(t) vs 单位样值响应h[n]",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.830207"
+  },
+  {
+    "id": "cr_36",
+    "sourceId": 1521,
+    "targetId": 1574,
+    "label": "连续卷积引入 vs 离散卷积引入",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.847786"
+  },
+  {
+    "id": "cr_37",
+    "sourceId": 1525,
+    "targetId": 1524,
+    "label": "连续卷积性质 vs 离散卷积性质",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.853956"
+  },
+  {
+    "id": "cr_38",
+    "sourceId": 1577,
+    "targetId": 1521,
+    "label": "离散卷积计算 vs 连续卷积，方法各异",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.862207"
+  },
+  {
+    "id": "cr_39",
+    "sourceId": 1288,
+    "targetId": 1584,
+    "label": "拉氏变换定义 vs z变换定义",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.868618"
+  },
+  {
+    "id": "cr_40",
+    "sourceId": 1296,
+    "targetId": 1585,
+    "label": "s域收敛域 vs z域收敛域",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.875972"
+  },
+  {
+    "id": "cr_41",
+    "sourceId": 1302,
+    "targetId": 1586,
+    "label": "常用LT对 vs 常用ZT对",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.882917"
+  },
+  {
+    "id": "cr_42",
+    "sourceId": 1534,
+    "targetId": 1593,
+    "label": "s域部分分式 vs z域部分分式",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.891424"
+  },
+  {
+    "id": "cr_43",
+    "sourceId": 1540,
+    "targetId": 1608,
+    "label": "s域稳定性 vs z域稳定性，左半平面对单位圆内",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.897521"
+  },
+  {
+    "id": "cr_44",
+    "sourceId": 1344,
+    "targetId": 1515,
+    "label": "经典法求完全响应 vs 卷积法求零状态响应",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.904585"
+  },
+  {
+    "id": "cr_45",
+    "sourceId": 1248,
+    "targetId": 1274,
+    "label": "周期信号的FS vs 非周期信号的FT",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.912226"
+  },
+  {
+    "id": "cr_46",
+    "sourceId": 1284,
+    "targetId": 1259,
+    "label": "周期信号的FT vs 非周期信号的FT，冲激串对连续谱",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.919285"
+  },
+  {
+    "id": "cr_47",
+    "sourceId": 1274,
+    "targetId": 1612,
+    "label": "连续FT是四种傅里叶分析的起点",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.926828"
+  },
+  {
+    "id": "cr_48",
+    "sourceId": 1610,
+    "targetId": 1611,
+    "label": "DFS（周期离散）vs DTFT（非周期连续）",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.935918"
+  },
+  {
+    "id": "cr_49",
+    "sourceId": 1211,
+    "targetId": 1600,
+    "label": "S域系统分析 vs Z域系统分析",
+    "type": "compare",
+    "createdAt": "2026-06-13T22:19:10.942949"
+  },
+  {
+    "id": "cr_50",
+    "sourceId": 1254,
+    "targetId": 1267,
+    "label": "FS(T0有限)推广到FT(T0→∞)",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.949467"
+  },
+  {
+    "id": "cr_51",
+    "sourceId": 1274,
+    "targetId": 1288,
+    "label": "FT(jω)推广到LT(s=σ+jω)",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.955969"
+  },
+  {
+    "id": "cr_52",
+    "sourceId": 1288,
+    "targetId": 1316,
+    "label": "单边LT推广到双边LT",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.963089"
+  },
+  {
+    "id": "cr_53",
+    "sourceId": 1288,
+    "targetId": 1584,
+    "label": "LT(连续)离散化得ZT(离散)",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.969273"
+  },
+  {
+    "id": "cr_54",
+    "sourceId": 1274,
+    "targetId": 1611,
+    "label": "FT(连续时域)离散化得DTFT",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.976100"
+  },
+  {
+    "id": "cr_55",
+    "sourceId": 1611,
+    "targetId": 1615,
+    "label": "DTFT(无限长)截断得DFT(有限长)",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.983050"
+  },
+  {
+    "id": "cr_56",
+    "sourceId": 1615,
+    "targetId": 1616,
+    "label": "DFT加速为FFT",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.989555"
+  },
+  {
+    "id": "cr_57",
+    "sourceId": 1320,
+    "targetId": 1340,
+    "label": "一般系统概念特化为LTI系统",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:10.995464"
+  },
+  {
+    "id": "cr_58",
+    "sourceId": 1344,
+    "targetId": 1527,
+    "label": "时域分析法扩展到S域分析法",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:11.002560"
+  },
+  {
+    "id": "cr_59",
+    "sourceId": 1566,
+    "targetId": 1600,
+    "label": "离散时域分析扩展到Z域分析",
+    "type": "extends",
+    "createdAt": "2026-06-13T22:19:11.008866"
+  },
+  {
+    "id": "cr_60",
+    "sourceId": 1218,
+    "targetId": 1229,
+    "label": "正交分解的数学基础是正交函数集",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.016634"
+  },
+  {
+    "id": "cr_61",
+    "sourceId": 1232,
+    "targetId": 1233,
+    "label": "完备性确保均方误差可趋于零",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.023462"
+  },
+  {
+    "id": "cr_62",
+    "sourceId": 1230,
+    "targetId": 1248,
+    "label": "三角函数集/复指数集即傅里叶级数的基",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.030253"
+  },
+  {
+    "id": "cr_63",
+    "sourceId": 1253,
+    "targetId": 1233,
+    "label": "有限项FS的均方误差与正交分解的MSE同源",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.036488"
+  },
+  {
+    "id": "cr_64",
+    "sourceId": 1252,
+    "targetId": 1248,
+    "label": "奇偶性可简化傅里叶级数系数的计算",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.042487"
+  },
+  {
+    "id": "cr_65",
+    "sourceId": 1275,
+    "targetId": 1296,
+    "label": "FT存在条件与LT收敛域都涉及绝对可积",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.049464"
+  },
+  {
+    "id": "cr_66",
+    "sourceId": 1276,
+    "targetId": 1284,
+    "label": "FT性质同样适用于周期信号的FT",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.058024"
+  },
+  {
+    "id": "cr_67",
+    "sourceId": 1287,
+    "targetId": 1267,
+    "label": "FS系数与FT频谱有直接对应关系",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.064023"
+  },
+  {
+    "id": "cr_68",
+    "sourceId": 1291,
+    "targetId": 1288,
+    "label": "物理意义帮助理解拉氏变换的定义",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.072791"
+  },
+  {
+    "id": "cr_69",
+    "sourceId": 1297,
+    "targetId": 1296,
+    "label": "收敛坐标决定收敛域边界",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.079220"
+  },
+  {
+    "id": "cr_70",
+    "sourceId": 1301,
+    "targetId": 1364,
+    "label": "0-/0+问题与时域冲激匹配法直接相关",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.085723"
+  },
+  {
+    "id": "cr_71",
+    "sourceId": 1619,
+    "targetId": 1341,
+    "label": "拉氏变换微分性质对应LTI系统的微分特性",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.092215"
+  },
+  {
+    "id": "cr_72",
+    "sourceId": 1620,
+    "targetId": 1541,
+    "label": "终值定理可用于稳定性判断",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.099517"
+  },
+  {
+    "id": "cr_73",
+    "sourceId": 1535,
+    "targetId": 1534,
+    "label": "部分分式分解后查表即得逆变换结果",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.106224"
+  },
+  {
+    "id": "cr_74",
+    "sourceId": 1529,
+    "targetId": 1528,
+    "label": "H(s)的求法基于其定义",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.111039"
+  },
+  {
+    "id": "cr_75",
+    "sourceId": 1530,
+    "targetId": 1527,
+    "label": "H(s)的核心应用就是求零状态响应",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.115637"
+  },
+  {
+    "id": "cr_76",
+    "sourceId": 1538,
+    "targetId": 1536,
+    "label": "零极点位置直接决定h(t)波形",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.125452"
+  },
+  {
+    "id": "cr_77",
+    "sourceId": 1539,
+    "targetId": 1541,
+    "label": "极点分布同时影响自由/受迫响应和稳定性",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.132208"
+  },
+  {
+    "id": "cr_78",
+    "sourceId": 1568,
+    "targetId": 1569,
+    "label": "迭代法和时域经典法互补",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.139049"
+  },
+  {
+    "id": "cr_79",
+    "sourceId": 1579,
+    "targetId": 1578,
+    "label": "图解法和解析式法互为补充",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.145698"
+  },
+  {
+    "id": "cr_80",
+    "sourceId": 1580,
+    "targetId": 1578,
+    "label": "对位相乘法是解析法的快捷实现",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.152594"
+  },
+  {
+    "id": "cr_81",
+    "sourceId": 1576,
+    "targetId": 1574,
+    "label": "互联系统响应基于卷积原理",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.159102"
+  },
+  {
+    "id": "cr_82",
+    "sourceId": 1622,
+    "targetId": 1621,
+    "label": "指数加权与位移性构成ZT的核心性质",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.165777"
+  },
+  {
+    "id": "cr_83",
+    "sourceId": 1601,
+    "targetId": 1602,
+    "label": "差分方程求解需要系统函数H(z)",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.172401"
+  },
+  {
+    "id": "cr_84",
+    "sourceId": 1603,
+    "targetId": 1604,
+    "label": "z=esTs是连续与离散的桥梁",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.180493"
+  },
+  {
+    "id": "cr_85",
+    "sourceId": 1606,
+    "targetId": 1607,
+    "label": "零极点分布与ROC共同决定系统因果稳定性",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.187562"
+  },
+  {
+    "id": "cr_86",
+    "sourceId": 1521,
+    "targetId": 1364,
+    "label": "卷积引入与冲激匹配法都是时域分析核心",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.194237"
+  },
+  {
+    "id": "cr_87",
+    "sourceId": 1526,
+    "targetId": 1276,
+    "label": "卷积的频域性质来源于FT的基本性质",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.201579"
+  },
+  {
+    "id": "cr_88",
+    "sourceId": 1582,
+    "targetId": 1566,
+    "label": "对比总结帮助理解连续和离散的统一性",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.207917"
+  },
+  {
+    "id": "cr_89",
+    "sourceId": 1610,
+    "targetId": 1248,
+    "label": "DFS是FS的离散时域版本",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.214038"
+  },
+  {
+    "id": "cr_90",
+    "sourceId": 1611,
+    "targetId": 1274,
+    "label": "DTFT是FT的离散时域对应",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.222252"
+  },
+  {
+    "id": "cr_91",
+    "sourceId": 1612,
+    "targetId": 1287,
+    "label": "四种分析的核心规律：域的周期性↔离散性",
+    "type": "related",
+    "createdAt": "2026-06-13T22:19:11.228839"
+  }
+]
