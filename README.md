@@ -76,7 +76,6 @@ python run.py
 ├── requirements.txt                # Python 依赖清单
 ├── .env.example                    # API 密钥模板
 ├── topictree.json                  # 知识点原始数据（143 节点 DAG 结构）
-├── demo展示.mp4                    # 系统功能演示视频
 ├── demo概览.png                    # 功能概览截图
 ├── 知识图谱结课汇报.pptx           # 课程结课汇报 PPT
 │

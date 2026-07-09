@@ -19,6 +19,9 @@ payment.jpg
 # zip压缩包
 lqc交互展示demo.zip
 
+# 大文件（不上传）
+demo展示.mp4
+
 # 系统文件
 .DS_Store
 Thumbs.db
