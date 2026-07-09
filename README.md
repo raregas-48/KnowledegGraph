@@ -1,4 +1,4 @@
-# 信号与系统 — 交互式知识图谱
+# 知识图谱大作业：信号与系统课程交互式知识图谱
 
 本项目是**知识图谱课程大作业**，要求选取一门课程，将其知识体系构建为结构化知识图谱。我选择了 **《信号与系统》**——该课程概念抽象、公式繁多、章节间依赖关系紧密，天然适合用知识图谱来梳理知识脉络。
 
@@ -144,24 +144,6 @@ big_work/
 └── 知识图谱结课汇报.pptx           # 课程结课汇报 PPT
 ```
 
-## 数据流
-
-```
-topictree.json ──→ graph_service.py ──→ /api/graph ──→ Cytoscape.js 渲染
-     │                    │
-     │                    └──→ /api/node/{id} ──→ 详情面板
-     │                    └──→ /api/search ──→ 搜索定位
-     │                    └──→ /api/learning-path ──→ 学习路径
-     │
-custom_relations.json ──→ relation_service.py ──→ /api/relations ──→ 跨关联管理
-flashcards.json ──→ flashcard_service.py ──→ /api/flashcards ──→ 闪卡
-applications.json ──→ applications_service.py ──→ /api/applications ──→ 后续应用
-examples.json ──→ examples_service.py ──→ /api/examples ──→ 例题
-
-.env (API密钥) ──→ config.py ──→ chat_service.py ──→ DeepSeek API ──→ AI 助教
-.env (API密钥) ──→ config.py ──→ document_service.py ──→ DeepSeek API ──→ 文档解析
-```
-
 ## 使用指南
 
 ### 图谱操作
@@ -189,13 +171,6 @@ examples.json ──→ examples_service.py ──→ /api/examples ──→ �
 | ↺ 重置 | 重置布局 + 碰撞检测 |
 | 📷 导出 | 导出当前图谱为 PNG |
 | ❤️ 支持作者 | 赞赏码 |
-
-## 安全说明
-
-- API 密钥（`DEEPSEEK_API_KEY`）存储在 `.env` 文件中，该文件已加入 `.gitignore`，**不会被提交到 GitHub**
-- `.env.example` 提供密钥模板，可安全公开
-- 所有对 DeepSeek API 的调用都经过后端代理，浏览器端永远不会接触密钥
-- 文档上传的临时文件在分析完成后自动释放
 
 ## 数据统计
 
